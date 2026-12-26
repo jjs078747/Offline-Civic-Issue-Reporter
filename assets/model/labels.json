@@ -1,0 +1,16 @@
+{
+  "labels": [
+    "broken_road_sign",
+    "damaged_concrete",
+    "damaged_electric",
+    "dead_animal",
+    "fallen_tree",
+    "flooding",
+    "garbage",
+    "graffiti",
+    "open_manhole",
+    "pothole"
+  ],
+  "threshold": 0.6,
+  "temperature": 0.7
+}

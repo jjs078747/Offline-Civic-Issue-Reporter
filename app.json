@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "PCIR",
+    "slug": "pcir",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#3D1F47",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.pcir.app",
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-asset",
+      "onnxruntime-react-native",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "PCIR uses the camera to photograph civic issues.",
+          "photosPermission": "PCIR reads the photo you choose for a report."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "PCIR adds the issue location to your report."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "14e92ad6-464c-4274-9a7b-78fb6b9167ae"
+      }
+    }
+  }
+}
